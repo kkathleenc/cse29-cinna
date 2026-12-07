@@ -12,4 +12,4 @@ Cinnamoroll likes to sleep! *zzzz*
 ...he rolled over. still asleep. <u>do not disturb</u> 😴
 </details>
 
-Want to meet a scarier friend? [Boos and Cheers from Gengar →](./pokemon)
+Want to meet a scarier friend? [Boos and Cheers from Gengar →](./pokemon.md)
