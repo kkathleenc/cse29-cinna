@@ -5,7 +5,7 @@ Cinnamoroll likes to sleep! *zzzz*
 * sweets
 * friends
 
-![cinnamoroll](https://static.wikia.nocookie.net/hellokitty/images/a/a5/Mv-cinnamon.png/revision/latest?cb=20250930161135)
+![cinnamoroll](https://i.pinimg.com/736x/0d/3c/ad/0d3cad4741a9fb6b49a78ba8088310f0.jpg)
 
 <details>
 <summary>👉 click to wake up Cinnamoroll</summary>
