@@ -4,4 +4,4 @@ Gengar!
 # Fun Fact !! (actually more like a sad fact)
 * he was abandoned by his previous owner *sobs*
 
-[← back to Cinnamoroll](./)
+[← back to Cinnamoroll](./index.md)
